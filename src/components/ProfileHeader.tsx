@@ -21,7 +21,6 @@ interface ProfileHeaderProps {
   socialLinks?: {
     leetcode?: string;
     twitter?: string;
-    resume?: string;
     github?: string;
     linkedin?: string;
     medium?: string;
@@ -74,9 +73,7 @@ const ProfileHeader: React.FC<ProfileHeaderProps> = ({
     github: "https://github.com/KumarNirupam1",
     linkedin: "https://www.linkedin.com/in/kumarnirupam/",
     medium: "https://medium.com/@kumar.nirupam24",
-    resume:
-      "https://drive.google.com/file/d/1-APVoAU586ss5jyYiattgAmCPRWpin5M/view?usp=sharing",
-    leetcode : "https://leetcode.com/u/user8723jT/",
+    leetcode: "https://leetcode.com/u/user8723jT/",
   },
 }) => {
 

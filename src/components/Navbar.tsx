@@ -70,15 +70,11 @@ function Navbar() {
             <li onClick={() => handleNavClick("socials")} className="cursor-pointer hover:text-primary hover:underline transition-colors">Socials</li>
             <li onClick={() => navigate(`/blogs`)} className="cursor-pointer hover:text-primary hover:underline transition-colors">Blogs</li>
 
-            <li>
-              <a
-                href="https://drive.google.com/file/d/19RyNZzTxqUg6VWMEAmXxaXozPSblTF9R/view"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-primary hover:underline transition-colors"
-              >
-                Resume
-              </a>
+            <li
+              onClick={() => navigate(`/resume`)}
+              className="cursor-pointer hover:text-primary hover:underline transition-colors"
+            >
+              Resume
             </li>
           </ul>
 

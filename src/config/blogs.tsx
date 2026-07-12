@@ -55,6 +55,18 @@ export const blogs: BlogPost[] = [
     readTime: '8 min read',
     externalUrl: 'https://medium.com/@kumar.nirupam24/yaml-aint-just-a-markup-language-a-guide-to-data-serialization-fe95358c386e'
   },
+  {
+    id: '09',
+    title: `Docker — Beyond the Basics: Everything That Actually Matters`,
+    readTime: '18 min read',
+    externalUrl: 'https://medium.com/@kumar.nirupam24/docker-beyond-the-basics-everything-that-actually-matters-4c27caaa7560',
+  },
+  {
+    id: '10',
+    title: `What exactly is AI and an LLM?`,
+    readTime: '8 min read',
+    externalUrl: 'https://medium.com/@kumar.nirupam24/what-exactly-is-ai-and-an-llm-2366fe7599a6',
+  },
 ]
 
 export const getBlogById = (id: string): BlogPost | undefined => {

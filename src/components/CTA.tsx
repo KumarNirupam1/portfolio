@@ -10,8 +10,7 @@ export default function CTA({
     github: "https://github.com/KumarNirupam1",
     linkedin: "https://www.linkedin.com/in/kumarnirupam/",
     leetcode: "https://leetcode.com/u/user8723jT/",
-    resume:
-      "https://drive.google.com/file/d/1D9OdBbT4HA5DSvkw0bVl3WMm-huVaTNH/view?usp=sharing",
+    resume: "/resume",
     mail: "mailto:kumar.nirupam24@gmail.com",
   },
 }) {
@@ -133,8 +132,6 @@ export default function CTA({
                     <a
                       className={linkBaseClass}
                       href={socialLinks.resume}
-                      target="_blank"
-                      rel="noopener noreferrer"
                       style={linkStyle}
                     >
                       <Paperclip className={iconClass} />

@@ -1,9 +1,7 @@
-import {type Project } from "../types/projects.ts";
+import { type Project } from "../types/projects.ts";
+import felixAI from "../assets/felixAI.png";
 
-
-import {
-  FaReact,
-} from "react-icons/fa";
+import { FaReact } from "react-icons/fa";
 import {
   SiTailwindcss,
   SiVercel,
@@ -16,10 +14,113 @@ import {
   SiSupabase,
   SiResend,
   SiNextdotjs,
+  SiTypescript,
+  SiElectron,
+  SiDocker,
+  SiDeepgram,
 } from "react-icons/si";
 
-
 export const projects: Project[] = [
+  {
+    title: "FelixAI",
+    description:
+      "An AI companion that doesn't forget — screen-aware desktop assistant with self-hosted Cognee knowledge graph memory, vision, and voice.",
+    image: felixAI,
+    video: "",
+    link: "https://felix-ai-three.vercel.app",
+    technologies: [
+      {
+        name: "Electron",
+        icon: <SiElectron />,
+        color: "text-cyan-500",
+      },
+      {
+        name: "TypeScript",
+        icon: <SiTypescript />,
+        color: "text-blue-500",
+      },
+      {
+        name: "React",
+        icon: <FaReact />,
+        color: "text-cyan-400",
+      },
+      {
+        name: "Next.js",
+        icon: <SiNextdotjs />,
+        color: "text-neutral-900 dark:text-neutral-100",
+      },
+      {
+        name: "Docker",
+        icon: <SiDocker />,
+        color: "text-blue-400",
+      },
+      {
+        name: "Deepgram",
+        icon: <SiDeepgram />,
+        color: "text-green-500",
+      },
+      {
+        name: "Tailwind CSS",
+        icon: <SiTailwindcss />,
+        color: "text-sky-400",
+      },
+      {
+        name: "Vercel",
+        icon: <SiVercel />,
+        color: "text-neutral-900 dark:text-neutral-100",
+      },
+    ],
+    github: "https://github.com/KumarNirupam1/FelixAI",
+    live: "https://felix-ai-three.vercel.app",
+    details: true,
+    projectDetailsPageSlug: "/projects/felixai",
+    isWorking: true,
+  },
+  {
+    title: "Tambo Email",
+    description:
+      "A modern full-stack email platform built with Next.js that enables users to send transactional emails using Resend and manage email data securely with Supabase. Designed with a clean and responsive UI using Tailwind CSS.",
+    image: "/projects/tamboemail.png",
+    video: "",
+    link: "https://github.com/KumarNirupam1/tambo-email",
+    technologies: [
+      {
+        name: "Next.js",
+        icon: <SiNextdotjs />,
+        color: "text-neutral-900 dark:text-neutral-100",
+      },
+      {
+        name: "Vercel",
+        icon: <SiVercel />,
+        color: "text-neutral-900 dark:text-neutral-100",
+      },
+      {
+        name: "JavaScript",
+        icon: <SiJavascript />,
+        color: "text-yellow-600",
+      },
+      {
+        name: "Resend",
+        icon: <SiResend />,
+        color: "text-black dark:text-white",
+      },
+      {
+        name: "Supabase",
+        icon: <SiSupabase />,
+        color: "text-green-500",
+      },
+      {
+        name: "Tailwind CSS",
+        icon: <SiTailwindcss />,
+        color: "text-sky-400",
+      },
+    ],
+    github: "https://github.com/KumarNirupam1/tambo-email",
+    live: "",
+    details: true,
+    projectDetailsPageSlug: "/projects/tamboemail",
+    isWorking: true,
+  },
   {
     title: "ChaiTeam",
     description:
@@ -27,15 +128,15 @@ export const projects: Project[] = [
     image: "/projects/chaiteam.png",
     video: "https://ik.imagekit.io/1gbvzfyglw/chaiteam.mp4",
     link: "https://chaiteam.in",
-   technologies: [
+    technologies: [
       {
         name: "Vite",
-        icon: <SiVite/>,
+        icon: <SiVite />,
         color: "text-purple-500",
       },
       {
         name: "JavaScript",
-        icon: <SiJavascript/>,
+        icon: <SiJavascript />,
         color: "text-yellow-600",
       },
       {
@@ -69,7 +170,7 @@ export const projects: Project[] = [
         color: "text-sky-400",
       },
     ],
-    github: "https://github.com/KUMARNiru007/ChaiTeam",
+    github: "https://github.com/KumarNirupam1/ChaiTeam",
     live: "https://chaiteam.in",
     details: true,
     projectDetailsPageSlug: "/projects/chaiteam",
@@ -85,12 +186,12 @@ export const projects: Project[] = [
     technologies: [
       {
         name: "Vite",
-        icon: <SiVite/>,
+        icon: <SiVite />,
         color: "text-purple-500",
       },
       {
         name: "JavaScript",
-        icon: <SiJavascript/>,
+        icon: <SiJavascript />,
         color: "text-yellow-600",
       },
       {
@@ -124,11 +225,11 @@ export const projects: Project[] = [
         color: "text-sky-400",
       },
     ],
-    github: "https://github.com/KUMARNiru007/leetsheet",
+    github: "https://github.com/KumarNirupam1/leetsheet",
     live: "https://leetsheet.in",
     details: true,
     projectDetailsPageSlug: "/projects/leetsheet",
-    isWorking: false,
+    isWorking: true,
   },
   {
     title: "SwingUI",
@@ -137,15 +238,15 @@ export const projects: Project[] = [
     image: "/projects/swingui.png",
     video: "https://ik.imagekit.io/3nhjdvgkk/swingui.mp4",
     link: "https://swingui.com",
-   technologies: [
+    technologies: [
       {
         name: "Vite",
-        icon: <SiVite/>,
+        icon: <SiVite />,
         color: "text-purple-500",
       },
       {
         name: "JavaScript",
-        icon: <SiJavascript/>,
+        icon: <SiJavascript />,
         color: "text-yellow-600",
       },
       {
@@ -164,58 +265,12 @@ export const projects: Project[] = [
         color: "text-sky-400",
       },
     ],
-    github: "https://github.com/KUMARNiru007/SwingUI",
+    github: "https://github.com/KumarNirupam1/SwingUI",
     live: "https://swingui.com",
     details: true,
     projectDetailsPageSlug: "/projects/swingui",
     isWorking: false,
   },
-  {
-  title: "Tambo Email",
-  description:
-    "A modern full-stack email platform built with Next.js that enables users to send transactional emails using Resend and manage email data securely with Supabase. Designed with a clean and responsive UI using Tailwind CSS.",
-  image: "/projects/tamboemail.png", // add screenshot
-  video: "",
-  link: "https://github.com/KUMARNiru007/tambo-email",
-  technologies: [
-    {
-      name: "Next.js",
-      icon: <SiNextdotjs />,
-      color: "text-neutral-900 dark:text-neutral-100",
-    },
-    {
-        name: "Vercel",
-        icon: <SiVercel />,
-        color: "text-neutral-900 dark:text-neutral-100",
-      },
-    {
-        name: "JavaScript",
-        icon: <SiJavascript/>,
-        color: "text-yellow-600",
-      },
-    {
-      name: "Resend",
-      icon: <SiResend />, // make sure you imported this icon
-      color: "text-black dark:text-white",
-    },
-    {
-      name: "Supabase",
-      icon: <SiSupabase />,
-      color: "text-green-500",
-    },
-    {
-      name: "Tailwind CSS",
-      icon: <SiTailwindcss />,
-      color: "text-sky-400",
-    },
-  ],
-  github: "https://github.com/KUMARNiru007/tambo-email",
-  live: "", 
-  details: true,
-  projectDetailsPageSlug: "/projects/tamboemail",
-  isWorking: true,
-},
-
   {
     title: "CloudBox",
     description:
@@ -226,12 +281,12 @@ export const projects: Project[] = [
     technologies: [
       {
         name: "Vite",
-        icon: <SiVite/>,
+        icon: <SiVite />,
         color: "text-purple-500",
       },
       {
         name: "JavaScript",
-        icon: <SiJavascript/>,
+        icon: <SiJavascript />,
         color: "text-yellow-600",
       },
       {
@@ -265,7 +320,7 @@ export const projects: Project[] = [
         color: "text-neutral-900 dark:text-neutral-100",
       },
     ],
-    github: "https://github.com/KUMARNiru007/CloudBox",
+    github: "https://github.com/KumarNirupam1/CloudBox",
     live: "https://cloud-box-storage-one.vercel.app/",
     details: true,
     projectDetailsPageSlug: "/projects/cloudbox",
