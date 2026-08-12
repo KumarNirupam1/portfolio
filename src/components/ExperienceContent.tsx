@@ -3,6 +3,7 @@ import { ChevronDown } from "lucide-react";
 import { Tooltip, TooltipTrigger, TooltipContent } from "../components/ui/tooltip";
 import Reveal from "../components/Reveal";
 import image from "../assets/medyatra.jpg"
+import systemaOpsLogo from "../assets/systemaops_logo.jpg"
 import SectionHeading from "./SectionHeading";
 import Container from "./Container";
 
@@ -24,6 +25,18 @@ const ExperienceContent: React.FC = () => {
   const [expanded, setExpanded] = useState<Record<string, boolean>>({});
 
   const experiences: ExperienceItem[] = [
+    {
+      company: "SystemaOps",
+      position: "Infrastructure Engineering Intern",
+      duration: "May 2026 - Present",
+      location: "Remote",
+      achievements: [
+        "Support the developer team's deployment workflow by provisioning, deploying, and maintaining applications on Linux servers using Docker and Bash automation.",
+        "Diagnose and resolve server and deployment issues across environments, reducing turnaround time on production incidents.",
+        "Maintain containerized infrastructure and CI/CD pipelines supporting multiple internal projects.",
+      ],
+      logoUrl: systemaOpsLogo,
+    },
     {
       company: "MedYatra",
       position: "Backend Developer ( Intern )",
